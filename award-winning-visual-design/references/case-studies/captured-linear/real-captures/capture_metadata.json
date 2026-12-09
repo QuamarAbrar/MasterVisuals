@@ -1,0 +1,81 @@
+{
+  "site_name": "Linear",
+  "source_url": "https://linear.app/",
+  "captured_at_utc": "2026-12-09T22:21:34.559680+00:00",
+  "engine": "playwright-chromium",
+  "screenshots": [
+    {
+      "file": "01_desktop_scroll_000.png",
+      "device": "desktop",
+      "scroll_ratio": 0.0,
+      "scroll_y": 0,
+      "page_height": 8819
+    },
+    {
+      "file": "02_desktop_scroll_025.png",
+      "device": "desktop",
+      "scroll_ratio": 0.25,
+      "scroll_y": 1964,
+      "page_height": 8819
+    },
+    {
+      "file": "03_desktop_scroll_050.png",
+      "device": "desktop",
+      "scroll_ratio": 0.5,
+      "scroll_y": 3929,
+      "page_height": 8819
+    },
+    {
+      "file": "04_desktop_scroll_075.png",
+      "device": "desktop",
+      "scroll_ratio": 0.75,
+      "scroll_y": 5894,
+      "page_height": 8819
+    },
+    {
+      "file": "05_desktop_scroll_100.png",
+      "device": "desktop",
+      "scroll_ratio": 1.0,
+      "scroll_y": 7859,
+      "page_height": 8819
+    },
+    {
+      "file": "06_mobile_scroll_000.png",
+      "device": "mobile",
+      "scroll_ratio": 0.0,
+      "scroll_y": 0,
+      "page_height": 9474
+    },
+    {
+      "file": "07_mobile_scroll_025.png",
+      "device": "mobile",
+      "scroll_ratio": 0.25,
+      "scroll_y": 2157,
+      "page_height": 9474
+    },
+    {
+      "file": "08_mobile_scroll_050.png",
+      "device": "mobile",
+      "scroll_ratio": 0.5,
+      "scroll_y": 4315,
+      "page_height": 9474
+    },
+    {
+      "file": "09_mobile_scroll_075.png",
+      "device": "mobile",
+      "scroll_ratio": 0.75,
+      "scroll_y": 6472,
+      "page_height": 9474
+    },
+    {
+      "file": "10_mobile_scroll_100.png",
+      "device": "mobile",
+      "scroll_ratio": 1.0,
+      "scroll_y": 8630,
+      "page_height": 9474
+    }
+  ],
+  "final_url": "https://linear.app/",
+  "http_status": 200,
+  "page_title": "Linear \u2013 Plan, build, and review software"
+}

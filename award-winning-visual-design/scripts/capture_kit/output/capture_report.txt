@@ -1,0 +1,30 @@
+Capture report — 2026-12-09T22:22:56.622622+00:00
+Successful archives: 14 / 24
+
+OK | Lando Norris | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/lando-norris.zip | 10 screenshots
+OK | Dropbox Brand | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/dropbox-brand.zip | 10 screenshots
+OK | Igloo Inc | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/igloo-inc.zip | 10 screenshots
+OK | Bruno Simon | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/bruno-simon.zip | 10 screenshots
+OK | Lusion | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/lusion.zip | 10 screenshots
+OK | Immersive Garden | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/immersive-garden.zip | 10 screenshots
+OK | Resn | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/resn.zip | 10 screenshots
+OK | Active Theory | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/active-theory.zip | 10 screenshots
+OK | Locomotive | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/locomotive.zip | 10 screenshots
+OK | KPR | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/kpr.zip | 10 screenshots
+OK | Mana Yerba Mate | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/mana-yerba-mate.zip | 10 screenshots
+FAILED | Don't Board Me | https://dontboard.me/ | Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://dontboard.me/
+Call log:
+  - navigating to "https://dontboard.me/", waiting until "domcontentloaded"
+
+OK | Stripe | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/stripe.zip | 10 screenshots
+OK | Linear | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/linear.zip | 10 screenshots
+FAILED | Framer | https://www.framer.com/ | TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+OK | Notion | /Users/creepydrippypasta/.claude/skills/award-winning-visual-design/scripts/capture_kit/output/notion.zip | 10 screenshots
+FAILED | Figma | https://www.figma.com/ | TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+FAILED | Apple | https://www.apple.com/ | TargetClosedError: Browser.new_page: Target page, context or browser has been closed
+FAILED | Awwwards | https://www.awwwards.com/ | TargetClosedError: Browser.new_page: Target page, context or browser has been closed
+FAILED | CSS Design Awards | https://www.cssdesignawards.com/ | TargetClosedError: Browser.new_page: Target page, context or browser has been closed
+FAILED | The FWA | https://thefwa.com/ | TargetClosedError: Browser.new_page: Target page, context or browser has been closed
+FAILED | SiteInspire | https://www.siteinspire.com/ | TargetClosedError: Browser.new_page: Target page, context or browser has been closed
+FAILED | Recent Design | https://recent.design/ | TargetClosedError: Browser.new_page: Target page, context or browser has been closed
+FAILED | One Page Love | https://onepagelove.com/ | TargetClosedError: Browser.new_page: Target page, context or browser has been closed

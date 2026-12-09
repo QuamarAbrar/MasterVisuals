@@ -1,0 +1,81 @@
+{
+  "site_name": "Mana Yerba Mate",
+  "source_url": "https://manayerbamate.com/",
+  "captured_at_utc": "2026-12-09T22:20:43.416981+00:00",
+  "engine": "playwright-chromium",
+  "screenshots": [
+    {
+      "file": "01_desktop_scroll_000.png",
+      "device": "desktop",
+      "scroll_ratio": 0.0,
+      "scroll_y": 0,
+      "page_height": 13703
+    },
+    {
+      "file": "02_desktop_scroll_025.png",
+      "device": "desktop",
+      "scroll_ratio": 0.25,
+      "scroll_y": 3185,
+      "page_height": 13703
+    },
+    {
+      "file": "03_desktop_scroll_050.png",
+      "device": "desktop",
+      "scroll_ratio": 0.5,
+      "scroll_y": 6371,
+      "page_height": 13703
+    },
+    {
+      "file": "04_desktop_scroll_075.png",
+      "device": "desktop",
+      "scroll_ratio": 0.75,
+      "scroll_y": 9557,
+      "page_height": 13703
+    },
+    {
+      "file": "05_desktop_scroll_100.png",
+      "device": "desktop",
+      "scroll_ratio": 1.0,
+      "scroll_y": 12743,
+      "page_height": 13703
+    },
+    {
+      "file": "06_mobile_scroll_000.png",
+      "device": "mobile",
+      "scroll_ratio": 0.0,
+      "scroll_y": 0,
+      "page_height": 5950
+    },
+    {
+      "file": "07_mobile_scroll_025.png",
+      "device": "mobile",
+      "scroll_ratio": 0.25,
+      "scroll_y": 1276,
+      "page_height": 5950
+    },
+    {
+      "file": "08_mobile_scroll_050.png",
+      "device": "mobile",
+      "scroll_ratio": 0.5,
+      "scroll_y": 2553,
+      "page_height": 5950
+    },
+    {
+      "file": "09_mobile_scroll_075.png",
+      "device": "mobile",
+      "scroll_ratio": 0.75,
+      "scroll_y": 3829,
+      "page_height": 5950
+    },
+    {
+      "file": "10_mobile_scroll_100.png",
+      "device": "mobile",
+      "scroll_ratio": 1.0,
+      "scroll_y": 5106,
+      "page_height": 5950
+    }
+  ],
+  "final_url": "https://manayerbamate.com/",
+  "http_status": 200,
+  "page_title": "MANA yerba mat\u00e9 | Infusion \u00e9nergisante | Fait au Qu\u00e9bec \u2013 MANA yerba mate"
+}
