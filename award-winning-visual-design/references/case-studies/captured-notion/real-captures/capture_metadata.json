@@ -1,0 +1,81 @@
+{
+  "site_name": "Notion",
+  "source_url": "https://www.notion.com/",
+  "captured_at_utc": "2026-12-09T22:21:58.712539+00:00",
+  "engine": "playwright-chromium",
+  "screenshots": [
+    {
+      "file": "01_desktop_scroll_000.png",
+      "device": "desktop",
+      "scroll_ratio": 0.0,
+      "scroll_y": 0,
+      "page_height": 4820
+    },
+    {
+      "file": "02_desktop_scroll_025.png",
+      "device": "desktop",
+      "scroll_ratio": 0.25,
+      "scroll_y": 965,
+      "page_height": 4820
+    },
+    {
+      "file": "03_desktop_scroll_050.png",
+      "device": "desktop",
+      "scroll_ratio": 0.5,
+      "scroll_y": 1930,
+      "page_height": 4820
+    },
+    {
+      "file": "04_desktop_scroll_075.png",
+      "device": "desktop",
+      "scroll_ratio": 0.75,
+      "scroll_y": 2895,
+      "page_height": 4820
+    },
+    {
+      "file": "05_desktop_scroll_100.png",
+      "device": "desktop",
+      "scroll_ratio": 1.0,
+      "scroll_y": 3860,
+      "page_height": 4820
+    },
+    {
+      "file": "06_mobile_scroll_000.png",
+      "device": "mobile",
+      "scroll_ratio": 0.0,
+      "scroll_y": 0,
+      "page_height": 4616
+    },
+    {
+      "file": "07_mobile_scroll_025.png",
+      "device": "mobile",
+      "scroll_ratio": 0.25,
+      "scroll_y": 943,
+      "page_height": 4616
+    },
+    {
+      "file": "08_mobile_scroll_050.png",
+      "device": "mobile",
+      "scroll_ratio": 0.5,
+      "scroll_y": 1886,
+      "page_height": 4616
+    },
+    {
+      "file": "09_mobile_scroll_075.png",
+      "device": "mobile",
+      "scroll_ratio": 0.75,
+      "scroll_y": 2829,
+      "page_height": 4616
+    },
+    {
+      "file": "10_mobile_scroll_100.png",
+      "device": "mobile",
+      "scroll_ratio": 1.0,
+      "scroll_y": 3772,
+      "page_height": 4616
+    }
+  ],
+  "final_url": "https://www.notion.com/",
+  "http_status": 200,
+  "page_title": "A shared brain for your team and agents | Notion"
+}
