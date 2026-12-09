@@ -51,3 +51,19 @@ When gathering fresh visual evidence from live reference URLs or refreshing `ref
 - Captures **10 genuine browser screenshots per site** (5 desktop `1440×960` + 5 mobile `390×844` at `0%`, `25%`, `50%`, `75%`, and `100%` scroll stops, with 5 distinct fallback viewport sizes for single-screen WebGL sites).
 - Run `python3 scripts/capture_kit/capture_sites.py --sync-skill` locally to populate `references/case-studies/<study>/real-captures/` and produce per-site ZIP archives in `scripts/capture_kit/output/`.
 - Never fabricate screenshots if a target URL blocks headless automation; inspect `output/capture_report.txt` and rely on existing schematic plates + `ANALYSIS.md` studies for blocked domains.
+
+<!-- BEGIN MASTER VISUALS EVIDENCE MAPPING ADDENDUM -->
+
+## Evidence-Led Website Study Gate (Additive MasterVisuals Integration)
+
+For reference-site analysis, load `references/evidence-led-case-study-workflow.md`, `references/site-specific-ux-mapping-guide.md`, and the matching `references/site-guides/<site-slug>.md`. Use `references/case-study-template.md` as the canonical per-study format and `references/interaction-test-protocol.md` for all behavior, motion, and accessibility tests.
+
+Treat every site guide, inspection lens, award claim, and candidate skill destination as a research prompt until the source is verified. Inspect every supplied PNG/recording. Each screenshot must receive a stable ID, an individual observation record, a row in `SNAPSHOT_MAP.md`, and one or more valid Finding IDs—or a reasoned `NO_SEPARATE_FINDING: ...` note. Compare the five responsive pairs (`P01`–`P05`) by actual content and metadata; do not assume paired shots show identical sections.
+
+Every finding must separate **Observed → Interpretation → Implementation rule**, cite exact screenshot/interaction evidence IDs, specify a concrete skill destination and rule to add/amend/reject, explain when not to reuse the pattern, and state confidence plus verification method. Never infer hover, click, keyboard, motion, timing, easing, or screen-reader behavior from a static screenshot. Use interaction captures or explicit tests for those claims.
+
+Do not mark a study `VERIFIED` until all assets have been inspected, every screenshot is mapped, responsive differences are documented, required skill destinations exist, known gaps are explicit, and `python3 scripts/audit_case_studies.py <case-study-folder> --skill-root .` passes. The audit verifies structure and integrity; a human must still judge the UX interpretation and run the existing `python3 scripts/slop_audit.py <target>` on generated UI code.
+
+This workflow is additive. It does not replace or weaken MasterVisuals' existing craft constraints, aesthetic presets, wire blueprints, motion anatomy, anti-slop matrix, master prompts, or `slop_audit.py` gate.
+
+<!-- END MASTER VISUALS EVIDENCE MAPPING ADDENDUM -->

@@ -1,0 +1,607 @@
+{
+  "registry_version": "1.1.0",
+  "purpose": "Capture targets and site-specific inspection questions for the 24 websites in the supplied website_snapshot_capture_kit.zip. These are hypotheses/questions only, not screenshot observations, current-state facts, awards, or UX findings.",
+  "standard_capture": {
+    "minimum_snapshots": 10,
+    "desktop_count": 5,
+    "mobile_count": 5,
+    "desktop_viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "mobile_viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "snapshot_ids": {
+      "desktop": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "mobile": [
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ]
+    },
+    "pairing_protocol": [
+      {
+        "pair_id": "P01",
+        "desktop_id": "S01",
+        "mobile_id": "S06",
+        "region": "opening / hero",
+        "focus": "proposition, primary hierarchy, global navigation, first action"
+      },
+      {
+        "pair_id": "P02",
+        "desktop_id": "S02",
+        "mobile_id": "S07",
+        "region": "upper content",
+        "focus": "content transition, orientation, first supporting proof"
+      },
+      {
+        "pair_id": "P03",
+        "desktop_id": "S03",
+        "mobile_id": "S08",
+        "region": "main content",
+        "focus": "core information architecture, feature/project/story structure"
+      },
+      {
+        "pair_id": "P04",
+        "desktop_id": "S04",
+        "mobile_id": "S09",
+        "region": "lower content / conversion",
+        "focus": "proof, objections, CTA cadence, forms or next step"
+      },
+      {
+        "pair_id": "P05",
+        "desktop_id": "S05",
+        "mobile_id": "S10",
+        "region": "page end / footer",
+        "focus": "footer IA, secondary navigation, closing action, back-to-top or persistent UI"
+      }
+    ]
+  },
+  "sites": [
+    {
+      "name": "Lando Norris",
+      "slug": "lando-norris",
+      "url": "https://landonorris.com/",
+      "category": "personal-brand / sport",
+      "inspection_lens": [
+        "How quickly does the opening view establish person, tone, and current priority?",
+        "How do editorial storytelling, career proof, and external destinations relate?",
+        "Which motion cues guide attention and which need an accessible alternative?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/aesthetic-presets.md",
+        "references/component-and-motion-anatomy.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/lando-norris.md"
+    },
+    {
+      "name": "Dropbox Brand",
+      "slug": "dropbox-brand",
+      "url": "https://brand.dropbox.com/",
+      "category": "brand system / editorial",
+      "inspection_lens": [
+        "How is a brand system explained and browsed as a structured body of work?",
+        "How do typography, image treatment, and examples communicate brand rules?",
+        "How are navigation depth and return paths handled?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/aesthetic-presets.md",
+        "references/wire-blueprints.md",
+        "references/master-prompts.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/dropbox-brand.md"
+    },
+    {
+      "name": "Igloo Inc",
+      "slug": "igloo-inc",
+      "url": "https://igloo.inc/",
+      "category": "creative technology / brand",
+      "inspection_lens": [
+        "How is the company proposition made legible before visual experimentation takes over?",
+        "How do motion, imagery, and interaction support rather than obscure navigation?",
+        "What is the fallback experience for reduced motion or constrained devices?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/aesthetic-presets.md",
+        "references/component-and-motion-anatomy.md",
+        "references/wire-blueprints.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/igloo-inc.md"
+    },
+    {
+      "name": "Bruno Simon",
+      "slug": "bruno-simon",
+      "url": "https://bruno-simon.com/",
+      "category": "interactive portfolio / 3D",
+      "inspection_lens": [
+        "How are controls, goals, and navigation discoverable in an unusual 3D environment?",
+        "What information is available without completing the interactive experience?",
+        "How can keyboard, touch, reduced-motion, and low-performance users access the portfolio content?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/component-and-motion-anatomy.md",
+        "references/wire-blueprints.md",
+        "references/anti-slop-matrix.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/bruno-simon.md"
+    },
+    {
+      "name": "Lusion",
+      "slug": "lusion",
+      "url": "https://lusion.co/",
+      "category": "creative studio / immersive",
+      "inspection_lens": [
+        "How does the opening sequence balance spectacle with clear studio positioning?",
+        "How are project selection, case-study depth, and back navigation structured?",
+        "How does the experience adapt to narrow viewports and reduced motion?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/component-and-motion-anatomy.md",
+        "references/aesthetic-presets.md",
+        "references/wire-blueprints.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/lusion.md"
+    },
+    {
+      "name": "Immersive Garden",
+      "slug": "immersive-garden",
+      "url": "https://immersive-g.com/",
+      "category": "creative studio / storytelling",
+      "inspection_lens": [
+        "How are studio identity and project narratives sequenced?",
+        "How do media transitions signal progress and preserve orientation?",
+        "What remains understandable if animation or media loading fails?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/component-and-motion-anatomy.md",
+        "references/master-prompts.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/immersive-garden.md"
+    },
+    {
+      "name": "Resn",
+      "slug": "resn",
+      "url": "https://resn.co.nz/",
+      "category": "creative studio / experimental",
+      "inspection_lens": [
+        "How are experimental interactions introduced and exited?",
+        "How does navigation remain findable inside a non-standard visual system?",
+        "How are performance and user control balanced with rich media?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/component-and-motion-anatomy.md",
+        "references/anti-slop-matrix.md",
+        "references/aesthetic-presets.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/resn.md"
+    },
+    {
+      "name": "Active Theory",
+      "slug": "active-theory",
+      "url": "https://activetheory.net/",
+      "category": "creative technology / agency",
+      "inspection_lens": [
+        "How is technical capability communicated through the experience itself?",
+        "How do project stories expose role, contribution, and outcomes?",
+        "What are the loading, fallback, and motion-control behaviors?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/component-and-motion-anatomy.md",
+        "references/wire-blueprints.md",
+        "references/master-prompts.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/active-theory.md"
+    },
+    {
+      "name": "Locomotive",
+      "slug": "locomotive",
+      "url": "https://locomotive.ca/",
+      "category": "digital agency / portfolio",
+      "inspection_lens": [
+        "How does the landing page route distinct audiences toward work, services, and contact?",
+        "How is the project archive scanned, filtered, and entered?",
+        "How do typography and transitions maintain hierarchy across long pages?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/aesthetic-presets.md",
+        "references/component-and-motion-anatomy.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/locomotive.md"
+    },
+    {
+      "name": "KPR",
+      "slug": "kpr",
+      "url": "https://www.kprverse.com/",
+      "category": "creative experience / campaign",
+      "inspection_lens": [
+        "What is the central user action and how is it explained?",
+        "How do branded interactions provide feedback and preserve user orientation?",
+        "Which parts are essential content versus optional spectacle?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/component-and-motion-anatomy.md",
+        "references/wire-blueprints.md",
+        "references/anti-slop-matrix.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/kpr.md"
+    },
+    {
+      "name": "Mana Yerba Mate",
+      "slug": "mana-yerba-mate",
+      "url": "https://manayerbamate.com/",
+      "category": "consumer brand / commerce",
+      "inspection_lens": [
+        "How are product benefits, ingredients, and brand story prioritized?",
+        "How are product discovery, purchase, and trust cues connected?",
+        "How do mobile product details and purchase actions behave?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/aesthetic-presets.md",
+        "references/wire-blueprints.md",
+        "references/master-prompts.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/mana-yerba-mate.md"
+    },
+    {
+      "name": "Don't Board Me",
+      "slug": "dont-board-me",
+      "url": "https://dontboard.me/",
+      "category": "campaign / interactive",
+      "inspection_lens": [
+        "How is the concept explained to first-time visitors?",
+        "How do playful elements signal what is interactive and what is informational?",
+        "Are task completion and exit paths clear on touch devices?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/component-and-motion-anatomy.md",
+        "references/wire-blueprints.md",
+        "references/anti-slop-matrix.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/dont-board-me.md"
+    },
+    {
+      "name": "Stripe",
+      "slug": "stripe",
+      "url": "https://stripe.com/",
+      "category": "SaaS / developer platform",
+      "inspection_lens": [
+        "How are different buyer and developer journeys segmented?",
+        "How do product demonstrations, proof, docs, and pricing support evaluation?",
+        "How does navigation scale without overwhelming the first decision?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/component-and-motion-anatomy.md",
+        "references/master-prompts.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/stripe.md"
+    },
+    {
+      "name": "Linear",
+      "slug": "linear",
+      "url": "https://linear.app/",
+      "category": "SaaS / productivity",
+      "inspection_lens": [
+        "How is product value communicated with minimal copy?",
+        "How do interface demonstrations teach workflows and states?",
+        "How are team, enterprise, and individual use cases distinguished?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/component-and-motion-anatomy.md",
+        "references/anti-slop-matrix.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/linear.md"
+    },
+    {
+      "name": "Framer",
+      "slug": "framer",
+      "url": "https://www.framer.com/",
+      "category": "SaaS / website builder",
+      "inspection_lens": [
+        "How are creator, business, and agency audiences routed?",
+        "How are templates, examples, and interactive demos used to reduce uncertainty?",
+        "How does the path from inspiration to editing or publishing work?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/component-and-motion-anatomy.md",
+        "references/master-prompts.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/framer.md"
+    },
+    {
+      "name": "Notion",
+      "slug": "notion",
+      "url": "https://www.notion.com/",
+      "category": "SaaS / productivity",
+      "inspection_lens": [
+        "How are multiple product use cases organized without overwhelming new users?",
+        "How do templates and examples make abstract capabilities concrete?",
+        "How are sign-up, pricing, and team adoption paths differentiated?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/component-and-motion-anatomy.md",
+        "references/anti-slop-matrix.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/notion.md"
+    },
+    {
+      "name": "Figma",
+      "slug": "figma",
+      "url": "https://www.figma.com/",
+      "category": "SaaS / collaborative design",
+      "inspection_lens": [
+        "How does the site communicate collaboration and product breadth?",
+        "How are product families and role-based paths navigated?",
+        "How do examples and interface previews support understanding before sign-up?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/component-and-motion-anatomy.md",
+        "references/aesthetic-presets.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/figma.md"
+    },
+    {
+      "name": "Apple",
+      "slug": "apple",
+      "url": "https://www.apple.com/",
+      "category": "product storytelling / commerce",
+      "inspection_lens": [
+        "How are product benefits sequenced through scroll-led storytelling?",
+        "How do comparison, configuration, and purchase actions appear at the right time?",
+        "How do image scale, type, and navigation adapt on mobile?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/aesthetic-presets.md",
+        "references/master-prompts.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/apple.md"
+    },
+    {
+      "name": "Awwwards",
+      "slug": "awwwards",
+      "url": "https://www.awwwards.com/",
+      "category": "award / discovery platform",
+      "inspection_lens": [
+        "How are winners, nominees, collections, and categories distinguished?",
+        "How do filters, cards, and metadata support scanning and comparison?",
+        "How does a visitor move from discovery to a project's live site?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/component-and-motion-anatomy.md",
+        "references/anti-slop-matrix.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/awwwards.md"
+    },
+    {
+      "name": "CSS Design Awards",
+      "slug": "css-design-awards",
+      "url": "https://www.cssdesignawards.com/",
+      "category": "award / discovery platform",
+      "inspection_lens": [
+        "How are award categories, scoring, jurors, and project pages explained?",
+        "Which metadata is surfaced in listing views and why?",
+        "How are search, filtering, and project detail transitions handled?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/component-and-motion-anatomy.md",
+        "references/anti-slop-matrix.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/css-design-awards.md"
+    },
+    {
+      "name": "The FWA",
+      "slug": "the-fwa",
+      "url": "https://thefwa.com/",
+      "category": "award / digital showcase",
+      "inspection_lens": [
+        "How is the archive curated and how are featured works prioritized?",
+        "How do project previews communicate the nature of each experience?",
+        "How are award history and evaluation context made discoverable?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/aesthetic-presets.md",
+        "references/master-prompts.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/the-fwa.md"
+    },
+    {
+      "name": "SiteInspire",
+      "slug": "siteinspire",
+      "url": "https://www.siteinspire.com/",
+      "category": "website inspiration gallery",
+      "inspection_lens": [
+        "How are visual styles and industries represented in discovery filters?",
+        "How dense can the gallery be while preserving scanability?",
+        "How does the project page preserve context and connect to the source site?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/component-and-motion-anatomy.md",
+        "references/anti-slop-matrix.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/siteinspire.md"
+    },
+    {
+      "name": "Recent Design",
+      "slug": "recent-design",
+      "url": "https://recent.design/",
+      "category": "website inspiration gallery",
+      "inspection_lens": [
+        "How are new entries, trends, and categories surfaced?",
+        "How does visual preview quality affect rapid selection?",
+        "How are recency, curation, and source attribution communicated?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/component-and-motion-anatomy.md",
+        "references/anti-slop-matrix.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/recent-design.md"
+    },
+    {
+      "name": "One Page Love",
+      "slug": "one-page-love",
+      "url": "https://onepagelove.com/",
+      "category": "landing-page inspiration gallery",
+      "inspection_lens": [
+        "How are landing-page types and patterns indexed?",
+        "What metadata helps a user choose a relevant reference quickly?",
+        "How are screenshots, source links, and related examples presented?"
+      ],
+      "capture_status": "awaiting_capture",
+      "evidence_status": "PENDING",
+      "inspection_lens_type": "questions_only",
+      "required_output": "ANALYSIS.md with one record per screenshot and findings mapped to skill destination paths",
+      "candidate_skill_destinations": [
+        "references/wire-blueprints.md",
+        "references/aesthetic-presets.md",
+        "references/master-prompts.md"
+      ],
+      "mapping_status": "CANDIDATE_DESTINATIONS_ONLY_AWAITING_SCREENSHOT_REVIEW",
+      "guide": "site-guides/one-page-love.md"
+    }
+  ],
+  "provenance": "Derived from the URL list and script contained in website_snapshot_capture_kit.zip; the ZIP itself contains no captured screenshots.",
+  "capture_notes": [
+    "Pair IDs are comparison anchors, not a claim that paired screenshots show identical content; verify actual section_label and scroll_y before comparing.",
+    "Every capture is a still image with animation capture disabled for repeatability. Motion and interaction require separate tests.",
+    "Exact duplicate screenshots are retained and flagged; they must not be interpreted as separate visual evidence.",
+    "Inspection lenses and candidate destinations are prompts only. No UX finding is accepted until the actual PNG is inspected."
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "roster_version": "handover-brief-2026-12-10",
+  "status": "NOT_IMPORTED_SOURCE_ARCHIVE_NOT_AVAILABLE_IN_THIS_SESSION",
+  "note": "This is a name-and-award-claim index transcribed from the user-provided handover. It is not visual evidence. The described v3.1 ZIP and its image files were not attached in this session; URLs, manifests, screenshots, and analyses have not been independently inspected here. Two numbered study entries describe two named website properties each; preserve the original folder grouping while tracking each named property separately when source URLs become available.",
+  "studies": [
+    {
+      "id": "01",
+      "sites": [
+        "Lando Norris"
+      ],
+      "handover_award_claim": "Awwwards Site of the Year 2025"
+    },
+    {
+      "id": "02",
+      "sites": [
+        "Terminal Industries"
+      ],
+      "handover_award_claim": "SOTM Sep 2025"
+    },
+    {
+      "id": "03",
+      "sites": [
+        "Floema",
+        "PDA Architecture"
+      ],
+      "handover_award_claim": "SOTM May 2026; SOTD Dec 05, 2026"
+    },
+    {
+      "id": "04",
+      "sites": [
+        "MindMarket",
+        "Santioni Spirits"
+      ],
+      "handover_award_claim": "SOTM; Oct 2026 SOTM respectively"
+    },
+    {
+      "id": "05",
+      "sites": [
+        "Messenger"
+      ],
+      "handover_award_claim": "SOTY 2025"
+    },
+    {
+      "id": "06",
+      "sites": [
+        "Igloo Inc"
+      ],
+      "handover_award_claim": "SOTY 2024"
+    },
+    {
+      "id": "07",
+      "sites": [
+        "Opal Tadpole"
+      ],
+      "handover_award_claim": "SOTY 2024"
+    },
+    {
+      "id": "08",
+      "sites": [
+        "Lusion v3"
+      ],
+      "handover_award_claim": "SOTY 2023"
+    },
+    {
+      "id": "09",
+      "sites": [
+        "Scout Motors"
+      ],
+      "handover_award_claim": "SOTY 2025"
+    },
+    {
+      "id": "10",
+      "sites": [
+        "Pangram Pangram"
+      ],
+      "handover_award_claim": "SOTY 2021"
+    },
+    {
+      "id": "11",
+      "sites": [
+        "Griflan Labs"
+      ],
+      "handover_award_claim": "SOTD Dec 09, 2026"
+    },
+    {
+      "id": "12",
+      "sites": [
+        "Continuance"
+      ],
+      "handover_award_claim": "SOTD Dec 08, 2026"
+    },
+    {
+      "id": "13",
+      "sites": [
+        "premotio"
+      ],
+      "handover_award_claim": "SOTD Dec 07, 2026"
+    },
+    {
+      "id": "14",
+      "sites": [
+        "Monet 100"
+      ],
+      "handover_award_claim": "SOTD Dec 06, 2026"
+    },
+    {
+      "id": "15",
+      "sites": [
+        "Garcy Studio"
+      ],
+      "handover_award_claim": "SOTD Dec 04, 2026"
+    },
+    {
+      "id": "16",
+      "sites": [
+        "Kiss Branding"
+      ],
+      "handover_award_claim": "SOTD Dec 03, 2026"
+    },
+    {
+      "id": "17",
+      "sites": [
+        "Casa Momo"
+      ],
+      "handover_award_claim": "SOTD Dec 02, 2026"
+    },
+    {
+      "id": "18",
+      "sites": [
+        "Huxley Saga by Studio Freight"
+      ],
+      "handover_award_claim": "SOTD Nov 26, 2026"
+    },
+    {
+      "id": "19",
+      "sites": [
+        "Polpharma Biologics"
+      ],
+      "handover_award_claim": "SOTD Nov 25, 2026"
+    },
+    {
+      "id": "20",
+      "sites": [
+        "Artemii Lebedev"
+      ],
+      "handover_award_claim": "SOTD Nov 22, 2026"
+    },
+    {
+      "id": "21",
+      "sites": [
+        "SANTAL"
+      ],
+      "handover_award_claim": "SOTD Nov 15, 2026"
+    },
+    {
+      "id": "22",
+      "sites": [
+        "Why Zero"
+      ],
+      "handover_award_claim": "SOTM Sep 2026"
+    },
+    {
+      "id": "23",
+      "sites": [
+        "ERA Residence"
+      ],
+      "handover_award_claim": "SOTM Aug 2026"
+    },
+    {
+      "id": "24",
+      "sites": [
+        "Dropbox Brand"
+      ],
+      "handover_award_claim": "SOTM Feb 2025"
+    }
+  ],
+  "study_count_basis": "24 numbered study entries as described by the handover; studies 03 and 04 each name two website properties."
+}

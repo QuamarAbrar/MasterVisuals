@@ -128,3 +128,11 @@ Verified PNGs and `capture_metadata.json` are written to `references/case-studie
 ## License
 
 MIT — see [`LICENSE`](./LICENSE).
+
+<!-- BEGIN MASTER VISUALS EVIDENCE MAPPING README ADDENDUM -->
+
+## Evidence-mapped UX research
+
+MasterVisuals includes an evidence-led workflow for turning website screenshots into reusable design-engineering rules. Start with `award-winning-visual-design/references/site-specific-ux-mapping-guide.md`, then open the matching site guide. Each case study must contain one observation record per screenshot, five desktop/mobile comparison pairs, evidence-linked findings, and exact destinations/rules in the skill. Use `interaction-test-protocol.md` for behavioral and motion evidence; screenshots alone never prove these. Run `python3 award-winning-visual-design/scripts/audit_case_studies.py <case-study-folder> --skill-root award-winning-visual-design` before marking a study verified. Site-specific guides and registry lenses are prompts, not visual findings; never claim screenshot analysis until the image files have actually been inspected.
+
+<!-- END MASTER VISUALS EVIDENCE MAPPING README ADDENDUM -->
