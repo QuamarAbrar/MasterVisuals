@@ -1,22 +1,17 @@
-# MasterVisuals
+# MasterVisuals (v3.2.0)
 
 > **Principal-level visual design, creative engineering, and anti-slop UI architecture for AI coding agents.**
 
-MasterVisuals houses the [`award-winning-visual-design`](./award-winning-visual-design/SKILL.md) skill—a complete design system, motion choreography playbook, and deterministic static linter modeled on Awwwards Site of the Year and Site of the Month winners.
+MasterVisuals houses the [`award-winning-visual-design`](./award-winning-visual-design/SKILL.md) skill—combining **24 Awwwards SOTY & SOTD multi-screen case studies** with live multi-viewport reference captures, **8 rendered visual reference plates**, an **80-rule anti-card/anti-pill static linter** (`scripts/slop_audit.py`), and a **10-shot Playwright capture runner** (`scripts/capture_kit/capture_sites.py`).
 
 ---
 
-## Why MasterVisuals Eliminates AI Design Slop
+## What's New in v3.2.0
 
-Default LLM frontend output suffers from predictable failure modes: uncalibrated `#000000` / `#FFFFFF` contrast, generic `Inter` or `Space Grotesk` typography, 3-column icon-tile card grids, `transition: all` jank, and hollow marketing copy (*"Supercharge"*, *"Unleash"*, *"Seamless"*).
-
-MasterVisuals replaces guesswork with enforceable engineering invariants:
-
-- **Perceptual Color Physics (`OKLCH`):** Every palette is defined in `oklch(L% C H)` with hue-tinted neutrals (`C = 0.004–0.012`) and strict 60/30/10 restraint—banning raw `#000000` and `#FFFFFF`.
-- **Typographic Tension:** High-contrast display pairings (serif italic drama or tight grotesque sans) with `tabular-nums` monospace telemetry, capped prose measure (`58ch–68ch`), and `text-wrap: balance`.
-- **Anti-Slop Layout Discipline:** Replaces repetitive card grids and `border-left` accent stripes with `30–40%` breathing room, `1px` structural hairlines, asymmetric splits, and interactive micro-UIs.
-- **Weighted Motion & State Completeness:** GPU-composited animations (`transform`, `opacity`, `clip-path`) with `gsap.context()` cleanup, `prefers-reduced-motion` support, and complete `default` / `hover` / `active` / `focus-visible` / `loading` / `empty` / `error` states.
-- **Deterministic Verification:** Includes `slop_audit.py` for static anti-slop linting and integrates with Obscura headless browser (`obscura mcp`) for live visual QA.
+- **24 Awwwards SOTY & SOTD Case Studies (`references/case-studies/`):** Architectural deconstructions spanning Yearly Benchmarks (*Lando Norris*, *Messenger*, *Igloo Inc*, *Opal Tadpole*, *Lusion v3*, *Scout Motors*, *Pangram Pangram*) and Nov–Dec 2026 SOTD winners (*Griflan Labs*, *Continuance*, *premotio*, *Monet 100*, *PDA Architecture*, *Garcy Studio*, *Kiss Branding*, *Casa Momo*, *Huxley Saga*, *Polpharma Biologics*, *Artemii Lebedev*, *SANTAL*, *Why Zero*, *Era Residence*, *Dropbox Brand*).
+- **Live 10-Shot Multi-Viewport Capture Kit (`scripts/capture_kit/`):** Captures 5 desktop (`1440×960`) and 5 mobile (`390×844`) scroll-stop screenshots (`0% / 25% / 50% / 75% / 100%`) per reference site and syncs verified PNG sets directly into `references/case-studies/<study>/real-captures/`.
+- **80-Rule Anti-Card / Anti-Pill Linter (`scripts/slop_audit.py`):** Enforces zero pill-badge spam on non-button tags, zero 3-column rounded card grids, zero `#000000`/`#FFFFFF`, zero `transition: all`, and zero banned AI fonts/copy.
+- **Wire Blueprints & Reference Plates (`references/wire-blueprints.md`, `assets/plates/`):** Drop-in cardless hairline ledgers, `[ ]` corner-bracket telemetry cells, `100dvh` opening shots, and editorial arched frames.
 
 ---
 
@@ -28,13 +23,24 @@ MasterVisuals/
 ├── README.md
 └── award-winning-visual-design/
     ├── SKILL.md
+    ├── assets/
+    │   └── plates/                          # 8 rendered visual reference plates
     ├── references/
-    │   ├── aesthetic-presets.md
-    │   ├── anti-slop-matrix.md
-    │   ├── component-and-motion-anatomy.md
-    │   └── master-prompts.md
+    │   ├── aesthetic-presets.md             # 6 OKLCH & typography presets
+    │   ├── anti-slop-matrix.md              # 80 banned AI slop patterns
+    │   ├── awwwards-catalog.md              # Full SOTY & SOTD catalog
+    │   ├── awwwards-soty-and-sotd.md        # Yearly vs. daily synthesis matrix
+    │   ├── component-and-motion-anatomy.md  # Atomic layout & GSAP formulas
+    │   ├── master-prompts.md                # 4 production execution blueprints
+    │   ├── wire-blueprints.md               # Cardless HTML/CSS wire architectures
+    │   └── case-studies/                    # 24 SOTY/SOTD studies + real-captures/
     └── scripts/
-        └── slop_audit.py
+        ├── slop_audit.py                    # 80-rule anti-card / anti-pill linter
+        └── capture_kit/
+            ├── capture_sites.py             # 10-shot multi-viewport capture runner
+            ├── capture_sites_playwright.py  # Standalone Playwright runner
+            ├── requirements.txt
+            └── output/capture_report.txt    # Verified capture audit log
 ```
 
 ---
@@ -49,39 +55,49 @@ npx skills add QuamarAbrar/MasterVisuals
 
 ### Manual Installation by Agent
 
-Clone the repository and copy (or symlink) `award-winning-visual-design/` into your agent's skills directory:
-
-#### Claude Code (`~/.claude/skills/`)
-
 ```bash
 git clone https://github.com/QuamarAbrar/MasterVisuals.git /tmp/MasterVisuals
-mkdir -p ~/.claude/skills
-cp -r /tmp/MasterVisuals/award-winning-visual-design ~/.claude/skills/award-winning-visual-design
-```
 
-#### Gemini CLI (`~/.gemini/skills/`)
+# Claude Code
+mkdir -p ~/.claude/skills && cp -r /tmp/MasterVisuals/award-winning-visual-design ~/.claude/skills/
 
-```bash
-git clone https://github.com/QuamarAbrar/MasterVisuals.git /tmp/MasterVisuals
-mkdir -p ~/.gemini/skills
-cp -r /tmp/MasterVisuals/award-winning-visual-design ~/.gemini/skills/award-winning-visual-design
-```
+# Gemini CLI
+mkdir -p ~/.gemini/skills && cp -r /tmp/MasterVisuals/award-winning-visual-design ~/.gemini/skills/
 
-#### Codex CLI (`~/.agents/skills/`)
-
-```bash
-git clone https://github.com/QuamarAbrar/MasterVisuals.git /tmp/MasterVisuals
-mkdir -p ~/.agents/skills
-cp -r /tmp/MasterVisuals/award-winning-visual-design ~/.agents/skills/award-winning-visual-design
+# Codex CLI
+mkdir -p ~/.agents/skills && cp -r /tmp/MasterVisuals/award-winning-visual-design ~/.agents/skills/
 ```
 
 ---
 
+## 80-Rule Anti-Card / Anti-Pill Linter (`slop_audit.py`)
+
+Run `slop_audit.py` before shipping any frontend code. It scans `.html`, `.css`, `.jsx`, `.tsx`, `.js`, `.ts`, `.vue`, and `.svelte` files (skipping `node_modules`) for banned AI fonts, raw `#000000`/`#FFFFFF`, pill badges on non-button elements, 3-column rounded card-grid spam, `transition: all`, thick `border-left` stripes, and LLM hype copy.
+
+```bash
+python3 award-winning-visual-design/scripts/slop_audit.py ./src
+```
+
+Exit codes: `0` = `PASS`, `1` = `[SLOP]` violations found, `2` = missing target argument.
+
+---
+
+## Live 10-Shot Playwright Capture Runner (`capture_kit`)
+
+Refresh live multi-viewport reference captures across all 24 reference sites (`5` desktop `1440×960` + `5` mobile `390×844` scroll stops per site):
+
+```bash
+cd award-winning-visual-design/scripts/capture_kit
+python3 -m pip install -r requirements.txt
+python3 -m playwright install chromium
+python3 capture_sites.py --sync-skill
+```
+
+Verified PNGs and `capture_metadata.json` are written to `references/case-studies/<study>/real-captures/`, with a full audit log in `scripts/capture_kit/output/capture_report.txt`. Blocked or unreachable domains are never fabricated.
+
+---
+
 ## Obscura Headless Browser (`obscura mcp`) Configuration
-
-The skill uses **Obscura MCP** (`obscura-browser`) for automated visual inspection at desktop (`1440x900`) and mobile (`390x844`) viewports—checking contrast ratios, horizontal overflow, touch targets, and visual hierarchy.
-
-Add the following to your MCP client configuration (e.g. `~/.claude.json`, `~/.gemini/settings.json`, or your IDE's `mcpServers` config):
 
 ```json
 {
@@ -98,35 +114,14 @@ Add the following to your MCP client configuration (e.g. `~/.claude.json`, `~/.g
 
 ## 6 Awwwards-Deconstructed Aesthetic Presets
 
-Select **one** preset per project based on domain fit (defined in [`references/aesthetic-presets.md`](./award-winning-visual-design/references/aesthetic-presets.md)):
-
 | Preset | Domain & Lineage | Base & Accent (`OKLCH`) | Typography Pairing | Signature Mechanics |
 | :--- | :--- | :--- | :--- | :--- |
-| **Organic Tech** | Longevity clinics, botanical labs, editorial biotech | Warm Cream `oklch(95.2% 0.011 85)` + Deep Moss / Fired Clay `oklch(56.8% 0.145 36)` | *Plus Jakarta Sans* + *Cormorant Garamond* Italic + *IBM Plex Mono* | `0.04` `<feTurbulence>` grain, `2rem–3rem` radii, sliding fill buttons, diagnostic cards |
-| **Midnight Luxe** | Haute horlogerie, private wealth, architectural hospitality | Obsidian `oklch(14.5% 0.012 275)` + Brushed Champagne `oklch(74.5% 0.115 82)` | *Archivo* / *Neue Haas Grotesk* + *Playfair Display* Italic + *JetBrains Mono* | Horizontal hairlines, `power3.out` mask reveals, champagne speculars, sticky protocol cards |
-| **Brutalist Signal** | Quantitative trading desks, spatial telemetry, control rooms | Drafting Off-White `oklch(96.0% 0.006 85)` + Signal Red `oklch(57.5% 0.215 27)` | *Syne* / *Archivo Black* + *DM Serif Display* Italic + *Space Mono* | Strict `50/50` split with `1px` divider, `[ ]` HUD brackets, `//` nav, procedural `<canvas>` |
-| **Architectural Atelier** | Architectural monographs, galleries, bespoke furniture | Warm Plaster `oklch(92.2% 0.011 78)` + Muted Terracotta `oklch(48.5% 0.132 34)` | *Instrument Serif* + *Manrope* | 5 vertical baseline grid lines, `25vw` watermark type, arched image masks, `gsap.quickTo` hover previews |
-| **Liquid Chrome** | Hardware industrial design, spatial OS, optical instruments | Anodized Silver `oklch(95.5% 0.004 250)` + Specular Conic Refraction | *Syne* (metallic gradient) + *Plus Jakarta Sans* | Spinning `conic-gradient` liquid-metal borders, cursor-repelling `<canvas>` silver pool, 3D Soft-UI cards |
-| **Kinetic Telemetry** | Motorsport, Formula telemetry, real-time dev infrastructure | Carbon Pitch `oklch(12.5% 0.008 260)` + Volt Chartreuse `oklch(86.5% 0.195 115)` | *Archivo Black* / *Clash Display* + *JetBrains Mono* (`tabular-nums`) | Masked `skewY` reveals (`power4.out`), pinned horizontal sector scroll, live telemetry tickers |
-
----
-
-## Static Anti-Slop Linter (`slop_audit.py`)
-
-Run `slop_audit.py` against any file or directory before shipping UI code. It scans `.html`, `.css`, `.jsx`, `.tsx`, `.js`, `.ts`, `.vue`, and `.svelte` files (skipping `node_modules`) for banned default fonts, raw `#000000`/`#FFFFFF`, AI hype buzzwords, contrarian triplets, `transition: all`, thick `border-left` stripes, and dummy placeholder copy.
-
-```bash
-# Audit a single file
-python3 award-winning-visual-design/scripts/slop_audit.py path/to/index.html
-
-# Audit an entire frontend directory
-python3 award-winning-visual-design/scripts/slop_audit.py ./src
-```
-
-Exit codes:
-- `0` — `PASS: Zero static anti-slop violations detected.`
-- `1` — One or more `[SLOP]` violations found (prints `file:line -> reason`).
-- `2` — Missing target argument.
+| **Organic Tech** | Longevity clinics, botanical labs, editorial biotech | Warm Cream `oklch(95.2% 0.011 85)` + Fired Clay `oklch(56.8% 0.145 36)` | *Plus Jakarta Sans* + *Cormorant Garamond* Italic + *IBM Plex Mono* | `0.04` `<feTurbulence>` grain, `2rem–3rem` radii, sliding fill buttons |
+| **Midnight Luxe** | Haute horlogerie, private wealth, architectural hospitality | Obsidian `oklch(14.5% 0.012 275)` + Brushed Champagne `oklch(74.5% 0.115 82)` | *Archivo* / *Neue Haas Grotesk* + *Playfair Display* Italic + *JetBrains Mono* | Horizontal hairlines, `power3.out` mask reveals, sticky protocol cards |
+| **Brutalist Signal** | Quantitative trading desks, spatial telemetry, control rooms | Drafting Off-White `oklch(96.0% 0.006 85)` + Signal Red `oklch(57.5% 0.215 27)` | *Syne* / *Archivo Black* + *DM Serif Display* Italic + *Space Mono* | `50/50` split with `1px` divider, `[ ]` HUD brackets, `//` nav |
+| **Architectural Atelier** | Architectural monographs, galleries, bespoke furniture | Warm Plaster `oklch(92.2% 0.011 78)` + Muted Terracotta `oklch(48.5% 0.132 34)` | *Instrument Serif* + *Manrope* | 5 vertical baseline grid lines, `25vw` watermark, arched masks |
+| **Liquid Chrome** | Hardware industrial design, spatial OS, optical instruments | Anodized Silver `oklch(95.5% 0.004 250)` + Specular Conic Refraction | *Syne* (metallic gradient) + *Plus Jakarta Sans* | Spinning `conic-gradient` borders, cursor-repelling `<canvas>` pool |
+| **Kinetic Telemetry** | Motorsport, Formula telemetry, real-time dev infrastructure | Carbon Pitch `oklch(12.5% 0.008 260)` + Volt Chartreuse `oklch(86.5% 0.195 115)` | *Archivo Black* / *Clash Display* + *JetBrains Mono* (`tabular-nums`) | Masked `skewY` reveals (`power4.out`), pinned horizontal sector scroll |
 
 ---
 

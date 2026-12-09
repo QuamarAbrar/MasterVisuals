@@ -1,0 +1,81 @@
+{
+  "site_name": "Lando Norris",
+  "source_url": "https://landonorris.com/",
+  "captured_at_utc": "2026-12-09T22:16:31.207284+00:00",
+  "engine": "playwright-chromium",
+  "screenshots": [
+    {
+      "file": "01_desktop_scroll_000.png",
+      "device": "desktop",
+      "scroll_ratio": 0.0,
+      "scroll_y": 0,
+      "page_height": 14051
+    },
+    {
+      "file": "02_desktop_scroll_025.png",
+      "device": "desktop",
+      "scroll_ratio": 0.25,
+      "scroll_y": 3272,
+      "page_height": 14051
+    },
+    {
+      "file": "03_desktop_scroll_050.png",
+      "device": "desktop",
+      "scroll_ratio": 0.5,
+      "scroll_y": 6545,
+      "page_height": 14051
+    },
+    {
+      "file": "04_desktop_scroll_075.png",
+      "device": "desktop",
+      "scroll_ratio": 0.75,
+      "scroll_y": 9818,
+      "page_height": 14051
+    },
+    {
+      "file": "05_desktop_scroll_100.png",
+      "device": "desktop",
+      "scroll_ratio": 1.0,
+      "scroll_y": 13091,
+      "page_height": 14051
+    },
+    {
+      "file": "06_mobile_scroll_000.png",
+      "device": "mobile",
+      "scroll_ratio": 0.0,
+      "scroll_y": 0,
+      "page_height": 10078
+    },
+    {
+      "file": "07_mobile_scroll_025.png",
+      "device": "mobile",
+      "scroll_ratio": 0.25,
+      "scroll_y": 2308,
+      "page_height": 10078
+    },
+    {
+      "file": "08_mobile_scroll_050.png",
+      "device": "mobile",
+      "scroll_ratio": 0.5,
+      "scroll_y": 4617,
+      "page_height": 10079
+    },
+    {
+      "file": "09_mobile_scroll_075.png",
+      "device": "mobile",
+      "scroll_ratio": 0.75,
+      "scroll_y": 6926,
+      "page_height": 10079
+    },
+    {
+      "file": "10_mobile_scroll_100.png",
+      "device": "mobile",
+      "scroll_ratio": 1.0,
+      "scroll_y": 9235,
+      "page_height": 10079
+    }
+  ],
+  "final_url": "https://landonorris.com/",
+  "http_status": 200,
+  "page_title": "McLaren Formula 1 Driver \u2014 Lando Norris"
+}
